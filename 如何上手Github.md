@@ -1,22 +1,25 @@
-## 先從簡單的地方著手
+### 如何輕鬆上手 GitHub
 
-[Github](https://www.github.com)的學習路徑比較陡峭難爬， 因此，我們不要太著急，先想想看有沒有比他更簡單一點點的協作平台呢？
+GitHub 是一個功能強大且廣泛使用的協作平台，但由於它的學習曲線相對較陡，初學者可能會覺得難以開始。因此，我們可以先從較簡單的工具入手，逐步過渡到 GitHub。這樣可以減少學習的難度，並讓你更輕鬆地掌握基礎知識。
 
-有的，那就是no-code 網站設計中，非常好用的[hackMD](https://hackmd.io)。
+### 從簡單的工具開始
 
-我們從比較簡單的[hackMD](https://hackmd.io)，走階梯走到[Github](https://www.github.com)，會比較容易
+如果你覺得直接上手 GitHub 有些困難，那麼可以先從一個更簡單的協作平台開始，比如 no-code 網站設計中非常受歡迎的 [HackMD](https://hackmd.io)。HackMD 是一個易於使用的協作筆記工具，可以幫助你熟悉基本的協作概念，例如即時編輯、版本控制和多人協作。
 
-您可以先去[hackMD](https://hackmd.io)註冊一個帳號嗎？
+### 註冊 HackMD 帳號
 
-註冊帳號的方式非常簡單，您可以只要用Google Login就好了。
+要開始使用 HackMD，只需前往 [HackMD](https://hackmd.io) 的網站並註冊一個帳號。註冊過程非常簡單，你可以使用 Google 帳號直接登入，無需額外的設置。
 
-註冊好了，[hackMD](https://hackmd.io)之後，請把帳號email給你想合作的對象，例如[Bestian](https://hack.bestian.tw)，謝謝。
+註冊完成後，你可以將你的 HackMD 帳號與合作夥伴分享，例如[Bestian](https://hack.bestian.tw)，這樣你們就可以開始在 HackMD 上進行協作。
 
+### 過渡到 GitHub
 
-## 接下來我們再去申請一個[Github](https://www.github.com)帳號
+當你熟悉了 HackMD 的基本操作後，就可以開始考慮申請一個 [GitHub](https://www.github.com) 帳號了。GitHub 是一個更為強大的平台，支持代碼管理、版本控制以及更複雜的協作功能。雖然 GitHub 的功能比 HackMD 複雜，但你已經通過 HackMD 建立了協作的基礎，這會讓你在學習 GitHub 時更加輕鬆。
 
+### 申請 GitHub 帳號
 
-<img width="890" alt="GitHub__Let’s_build_from_here_·_GitHub" src="https://github.com/3dw/github-tutorial/assets/109048/299156e4-71dc-4552-aa6a-8c468592f39c">
+前往 [GitHub](https://www.github.com) 註冊一個帳號。註冊過程簡單，只需填寫基本資訊。完成後，你就可以開始探索 GitHub 的各種功能，並逐步熟悉如何使用這個平台進行更高效的協作。
 
+---
 
-( 未完待續 ....  )
+接下來的步驟將帶你進一步深入了解 GitHub 的使用方法，以及如何將 HackMD 上學到的協作技能應用到 GitHub 上。
