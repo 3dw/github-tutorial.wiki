@@ -48,3 +48,7 @@
 * 選擇一個您熱愛並能對社會有貢獻的職業。
 * 比賺錢更重要的是，是在我們離開這世界之時，可以留給下一代更好的世界。
 * 工欲善其事，必先利其器。善用工具，例如[hackMD](https://hackmd.io) and/or [Github](https://www.github.com)， 可以讓你的團隊工作效率提高10倍以上。
+
+
+## 延伸學習Learn More：
+[完整的Markdown說明文件](https://hackmd.io/@eMP9zQQ0Qt6I8Uqp2Vqy6w/SyiOheL5N/%2FBVqowKshRH246Q7UDyodFA?type=book)
