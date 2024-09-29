@@ -23,3 +23,7 @@ GitHub 是一個功能強大且廣泛使用的協作平台，但由於它的學�
 ---
 
 接下來的步驟將帶你進一步深入了解 GitHub 的使用方法，以及如何將 HackMD 上學到的協作技能應用到 GitHub 上。
+
+請看[如何克隆一個專案](https://github.com/3dw/github-tutorial/wiki/%E5%A6%82%E4%BD%95%E5%85%8B%E9%9A%86(Clone)%E4%B8%80%E5%80%8B%E5%B0%88%E6%A1%88)
+及
+[如何使用分叉](https://github.com/3dw/github-tutorial/wiki/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E5%88%86%E5%8F%89Fork)
